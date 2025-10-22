@@ -1,0 +1,17 @@
+{
+  "plugins": [
+    {
+      "name": "Ai",
+      "className": "Ai",
+      "description": "Adds text to the editor.",
+      "path": "src/ai.ts",
+      "uiComponents": [
+        {
+          "name": "ai",
+          "type": "Button",
+          "iconPath": "theme/icons/ckeditor.svg"
+        }
+      ]
+    }
+  ]
+}
